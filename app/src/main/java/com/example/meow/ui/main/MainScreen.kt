@@ -122,7 +122,7 @@ fun MainScreen(
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // --- БЛОК 2: УДАРЕНИЯ (В стиле обычных карточек: белый фон, серая рамка, черный текст) ---
+
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -179,7 +179,7 @@ fun MainScreen(
             val context = LocalContext.current
 
             Column(modifier = Modifier.fillMaxWidth()) {
-                // Маленькая кнопка сброса слева над основной кнопкой
+                // rating reset button
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -188,7 +188,7 @@ fun MainScreen(
                 ) {
                     TextButton(
                         onClick = {
-                            // Удаляем сохранённые рейтинги для орфографии и ударений
+                            // delete saved rates
                             listOf("ege_prefs", "ege_prefs_accents").forEach { prefsName ->
                                 val prefs =
                                     context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)

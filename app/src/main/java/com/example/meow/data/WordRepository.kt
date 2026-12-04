@@ -26,7 +26,7 @@ object WordRepository {
             val inputStream = context.resources.openRawResource(R.raw.words)
             val jsonString = inputStream.bufferedReader().use { it.readText() }
 
-            // Читаем корневой объект JSON
+            // read JSON
             val rootObject = JSONObject(jsonString)
 
 
@@ -54,12 +54,12 @@ object WordRepository {
                 val ruleId = obj.optString("ruleId", "")
                 val rate = obj.optDouble("rate", 0.5)
 
-                // Автоматически подставляем правило из словаря по ruleId
+                // substitution a rule from ruleId
                 val ruleInfo = rulesMap[ruleId]
                 val ruleTitle = ruleInfo?.first ?: ""
                 val ruleExplanation = ruleInfo?.second ?: ""
 
-                // Читаем варианты (options) из JSON
+                // read letters variants from JSON
                 val jsonOptions = obj.optJSONArray("options")
                 val optionsList = mutableListOf<String>()
 
