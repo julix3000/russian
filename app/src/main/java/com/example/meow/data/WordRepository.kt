@@ -11,12 +11,12 @@ object WordRepository {
 
     data class WordCardItem(
         val word: String,
-        val maskedWord: String,
         val missingLetter: String,
         val wordPart: String,
         val ruleTitle: String,
         val ruleExplanation: String,
-        val options: List<String>
+        val options: List<String>,
+        val rate: Double
     )
 
     fun loadWordsOnce(context: Context) {
@@ -48,16 +48,16 @@ object WordRepository {
             for (i in 0 until jsonArray.length()) {
                 val obj = jsonArray.getJSONObject(i)
 
-                val cleanWord = obj.getString("word")
-                val masked = obj.getString("maskedWord")
+                val masked = obj.getString("word")
                 val missingLetter = obj.optString("missingLetter", "а").lowercase()
                 val wordPart = obj.getString("wordPart")
                 val ruleId = obj.optString("ruleId", "")
+                val rate = obj.optDouble("rate", 0.5)
 
                 // Автоматически подставляем правило из словаря по ruleId
                 val ruleInfo = rulesMap[ruleId]
-                val ruleTitle = ruleInfo?.first ?: "Правило ЕГЭ"
-                val ruleExplanation = ruleInfo?.second ?: "Повторите соответствующую орфограмму."
+                val ruleTitle = ruleInfo?.first ?: ""
+                val ruleExplanation = ruleInfo?.second ?: ""
 
                 // Читаем варианты (options) из JSON
                 val jsonOptions = obj.optJSONArray("options")
@@ -77,13 +77,13 @@ object WordRepository {
 
                 allWords.add(
                     WordCardItem(
-                        word = cleanWord,
-                        maskedWord = masked,
+                        word = masked,
                         missingLetter = missingLetter,
                         wordPart = wordPart,
                         ruleTitle = ruleTitle,
                         ruleExplanation = ruleExplanation,
-                        options = finalOptions
+                        options = finalOptions,
+                        rate = rate
                     )
                 )
             }
@@ -98,11 +98,11 @@ object WordRepository {
         return filtered.map { item ->
             WordCard(
                 word = item.word,
-                maskedWord = item.maskedWord,
                 missingLetter = item.missingLetter,
                 ruleTitle = item.ruleTitle,
                 ruleExplanation = item.ruleExplanation,
-                options = item.options
+                options = item.options,
+                rate = item.rate
             )
         }
     }

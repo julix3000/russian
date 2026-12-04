@@ -25,8 +25,9 @@ object AccentRepository {
                 val stressedIndex = obj.getInt("stressedIndex")
                 val ruleTitle = obj.getString("ruleTitle")
                 val ruleExplanation = obj.getString("ruleExplanation")
+                val rate = obj.optDouble("rate", 0.5)
 
-                list.add(AccentCard(word, stressedIndex, ruleTitle, ruleExplanation))
+                list.add(AccentCard(word, stressedIndex, ruleTitle, ruleExplanation, rate))
             }
 
             accentsList = list

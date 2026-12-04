@@ -23,13 +23,16 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.meow.data.AccentRepository
+import kotlin.math.min
+import kotlin.math.round
 import kotlin.random.Random
 
 data class AccentCard(
     val word: String,
     val stressedIndex: Int,
     val ruleTitle: String,
-    val ruleExplanation: String
+    val ruleExplanation: String,
+    var rate: Double
 )
 
 @Composable
@@ -47,10 +50,15 @@ fun AccentScreen(
 
     val wordsList = remember {
         AccentRepository.loadAccentsOnce(context)
-        AccentRepository.getAllAccents()
+        AccentRepository.getAllAccents().onEach { card ->
+            val savedRate = sharedPreferences.getFloat("rate_${card.word}", -1f)
+            if (savedRate != -1f) {
+                card.rate = savedRate.toDouble()
+            }
+        }
     }
-    var currentIndex by remember { mutableIntStateOf(Random.nextInt(0, wordsList.size)) }
 
+    var currentIndex by remember { mutableIntStateOf(pickNextWordIndex(wordsList)) }
     var selectedVowelIndex by remember { mutableStateOf<Int?>(null) }
     var isChecked by remember { mutableStateOf(false) }
     var isCorrect by remember { mutableStateOf(false) }
@@ -232,7 +240,8 @@ fun AccentScreen(
 
                         if (isChecked) {
                             val resultColor = if (isCorrect) Color(0xFF2E7D32) else Color(0xFFC62828)
-                            val resultText = if (isCorrect) "Правильно!" else "Неверно"
+                            val resultText = if (isCorrect) "Правильно! ${currentCard.rate}" else "Неверно ${currentCard.rate}"
+
 
                             Text(
                                 text = resultText,
@@ -317,6 +326,17 @@ fun AccentScreen(
                             isCorrect = (selectedVowelIndex == currentCard.stressedIndex)
                             isChecked = true
 
+                            val newRate = if (isCorrect) {
+                                round(currentCard.rate * 0.95 * 10000) / 10000.0
+                            } else {
+                                round(min(1.0, currentCard.rate * 1.2) * 10000) / 10000.0
+                            }
+                            currentCard.rate = newRate
+
+                            sharedPreferences.edit()
+                                .putFloat("rate_${currentCard.word}", newRate.toFloat())
+                                .apply()
+
                             if (isCorrect) {
                                 currentStreak++
                                 if (currentStreak > maxStreak) {
@@ -328,7 +348,7 @@ fun AccentScreen(
                             }
                         }
                     } else {
-                        currentIndex= Random.nextInt(0, wordsList.size)
+                        currentIndex = pickNextWordIndex(wordsList, currentIndex)
                         selectedVowelIndex = null
                         isChecked = false
                         showRule = false
@@ -346,12 +366,31 @@ fun AccentScreen(
                 )
             ) {
                 Text(
-                    text = if (!isChecked) "Ответить" else if (currentIndex < wordsList.size - 1) "Следующее слово" else "Завершить тренировку",
+                    text = if (!isChecked) "Ответить" else "Следующее слово",
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White
                 )
             }
         }
+    }
+}
+
+private fun pickNextWordIndex(words: List<AccentCard>, excludeIndex: Int = -1): Int {
+    if (words.size <= 1) return 0
+
+    val availableIndices = words.indices.filter { it != excludeIndex }
+
+    val chance = Random.nextInt(100)
+    val chosenGroup = when {
+        chance < 60 -> availableIndices.filter {  words[it].rate in 0.45..0.55 }   // 0..49  -> 50% шанс (рейтинг 0.5)
+        chance < 95 -> availableIndices.filter { words[it].rate > 0.5 } // 50..89 -> 40% шанс (рейтинг > 0.5)
+        else -> availableIndices.filter { words[it].rate < 0.5 }           // 90..99 -> 10% шанс (рейтинг < 0.5)
+    }
+
+    return if (chosenGroup.isNotEmpty()) {
+        chosenGroup.random()
+    } else {
+        availableIndices.random()
     }
 }

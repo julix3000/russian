@@ -23,15 +23,16 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.withStyle
 import kotlin.random.Random
-
+import kotlin.math.min
+import kotlin.math.round
 
 data class WordCard(
     val word: String,
-    val maskedWord: String,
     val missingLetter: String,
     val ruleTitle: String,
     val ruleExplanation: String,
-    val options: List<String>
+    val options: List<String>,
+    var rate: Double
 )
 
 @Composable
@@ -51,10 +52,16 @@ fun CardScreen(
 
     val wordsList = remember(selectedCategories) {
         WordRepository.loadWordsOnce(context)
-        WordRepository.getCardsForCategories(selectedCategories)
+        WordRepository.getCardsForCategories(selectedCategories).onEach { card ->
+
+            val savedRate = sharedPreferences.getFloat("rate_${card.word}", -1f)
+            if (savedRate != -1f) {
+                card.rate = savedRate.toDouble()
+            }
+        }
     }
 
-    var currentIndex by remember { mutableIntStateOf(Random.nextInt(0, wordsList.size)) }
+    var currentIndex by remember { mutableIntStateOf(pickNextWordIndex(wordsList)) }
     var selectedOption by remember { mutableStateOf<String?>(null) }
     var isChecked by remember { mutableStateOf(false) }
     var isCorrect by remember { mutableStateOf(false) }
@@ -148,10 +155,10 @@ fun CardScreen(
                         Spacer(modifier = Modifier.height(24.dp))
 
 
-                        val wordLength = currentCard.maskedWord.length
+                        val wordLength = currentCard.word.length
                         val adaptiveFontSize = when {
                             wordLength > 17 -> 23.sp
-                            wordLength > 15 -> 26.sp
+                            wordLength > 13 -> 26.sp
                             else -> 32.sp
                         }
                         val adaptiveBoxHeight = when {
@@ -168,9 +175,9 @@ fun CardScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.Center
                         ) {
-                            val underscoreIndex = currentCard.maskedWord.indexOf('_').let { if (it == -1) 0 else it }
-                            val partBefore = if (currentCard.maskedWord.contains('_')) currentCard.maskedWord.substring(0, underscoreIndex) else currentCard.maskedWord
-                            val partAfter = if (currentCard.maskedWord.contains('_')) currentCard.maskedWord.substring(underscoreIndex + 1) else ""
+                            val underscoreIndex = currentCard.word.indexOf('_').let { if (it == -1) 0 else it }
+                            val partBefore = if (currentCard.word.contains('_')) currentCard.word.substring(0, underscoreIndex) else currentCard.word
+                            val partAfter = if (currentCard.word.contains('_')) currentCard.word.substring(underscoreIndex + 1) else ""
 
                             Text(
                                 text = partBefore,
@@ -255,7 +262,9 @@ fun CardScreen(
 
                         if (isChecked) {
                             val resultColor = if (isCorrect) Color(0xFF2E7D32) else Color(0xFFC62828)
-                            val resultText = if (isCorrect) "Правильно!" else "Неверно. Правильный ответ: ${currentCard.missingLetter.uppercase()}"
+                            val resultText = if (isCorrect) "Правильно! ${currentCard.rate}" else "Неверно ${currentCard.rate}"
+
+
 
                             Text(
                                 text = resultText,
@@ -341,6 +350,17 @@ fun CardScreen(
                             isCorrect = selectedOption!!.trim().equals(currentCard.missingLetter.trim(), ignoreCase = true)
                             isChecked = true
 
+                            val newRate = if (isCorrect) {
+                                round(currentCard.rate * 0.9 * 10000) / 10000.0
+                            } else {
+                                round(min(1.0, currentCard.rate * 1.2) * 10000) / 10000.0
+                            }
+                            currentCard.rate = newRate
+
+                            sharedPreferences.edit()
+                                .putFloat("rate_${currentCard.word}", newRate.toFloat())
+                                .apply()
+
                             if (isCorrect) {
                                 currentStreak++
                                 if (currentStreak > maxStreak) {
@@ -352,7 +372,7 @@ fun CardScreen(
                             }
                         }
                     } else {
-                        currentIndex = Random.nextInt(0, wordsList.size)
+                        currentIndex = pickNextWordIndex(wordsList, currentIndex)
                         selectedOption = null
                         isChecked = false
                         showRule = false
@@ -370,7 +390,7 @@ fun CardScreen(
                 )
             ) {
                 Text(
-                    text = if (!isChecked) "Ответить" else if (currentIndex < wordsList.size - 1) "Следующее слово" else "Завершить тренировку",
+                    text = if (!isChecked) "Ответить" else "Следующее слово",
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White
@@ -379,3 +399,24 @@ fun CardScreen(
         }
     }
 }
+
+private fun pickNextWordIndex(words: List<WordCard>, excludeIndex: Int = -1): Int {
+    if (words.size <= 1) return 0
+
+    val availableIndices = words.indices.filter { it != excludeIndex }
+
+    val chance = Random.nextInt(100)
+    val chosenGroup = when {
+        chance < 60 -> availableIndices.filter {  words[it].rate in 0.45..0.55 }   // 0..49  -> 50% шанс (рейтинг 0.5)
+        chance < 95 -> availableIndices.filter { words[it].rate > 0.5 } // 50..89 -> 40% шанс (рейтинг > 0.5)
+        else -> availableIndices.filter { words[it].rate < 0.5 }           // 90..99 -> 10% шанс (рейтинг < 0.5)
+    }
+
+    return if (chosenGroup.isNotEmpty()) {
+        chosenGroup.random()
+    } else {
+        availableIndices.random()
+    }
+}
+
+

@@ -14,6 +14,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import android.content.Context
+import android.widget.Toast
+import androidx.compose.ui.platform.LocalContext
+
 
 @Composable
 fun MainScreen(
@@ -172,6 +176,45 @@ fun MainScreen(
                 }
             }
 
+            val context = LocalContext.current
+
+            Column(modifier = Modifier.fillMaxWidth()) {
+                // Маленькая кнопка сброса слева над основной кнопкой
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(bottom = 8.dp),
+                    horizontalArrangement = Arrangement.Start
+                ) {
+                    TextButton(
+                        onClick = {
+                            // Удаляем сохранённые рейтинги для орфографии и ударений
+                            listOf("ege_prefs", "ege_prefs_accents").forEach { prefsName ->
+                                val prefs =
+                                    context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)
+                                val editor = prefs.edit()
+                                prefs.all.keys
+                                    .filter { it.startsWith("rate_") }
+                                    .forEach { key -> editor.remove(key) }
+                                editor.apply()
+                            }
+
+                            Toast.makeText(
+                                context,
+                                "Рейтинг всех слов сброшен до 0.5",
+                                Toast.LENGTH_SHORT
+                            ).show()
+                        },
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp)
+                    ) {
+                        Text(
+                            text = "↺ Сбросить прогресс",
+                            fontSize = 13.sp,
+                            color = Color.Gray
+                        )
+                    }
+                }
+            }
             // Главная кнопка старта орфографии
             Button(
                 onClick = {
