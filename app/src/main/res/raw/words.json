@@ -121,15 +121,11 @@
       "explanation": "Твердый знак (Ъ) пишется после приставок на согласный перед гласными Е, Ё, Ю, Я. Мягкий знак (Ь) пишется внутри слова (в корне или суффиксе, но не после приставок) перед Е, Ё, Ю, Я, И."
     },
     {
-      "id": "SUF_OVA_EVA",
+      "id": "SUF_OVA_EVA_YVA",
       "title": "Суффиксы глаголов -ОВА- / -ЕВА-",
-      "explanation": "В глаголах пишется суффикс -ОВА- / -ЕВА-, если в форме 1-го лица единственного числа («я») глагол оканчивается на -УЮ / -ЮЮ (например: заведовать — заведую)."
+      "explanation": "В глаголах пишется суффикс -ОВА- / -ЕВА-, если в форме 1-го лица ед. числа («я») глагол оканчивается на -УЮ / -ЮЮ, если же он заканчивается на  -ЫВАЮ / -ИВАЮ, пишется суффикс -ЫВА- / -ИВА-"
     },
-    {
-      "id": "SUF_YVA_IVA",
-      "title": "Суффиксы глаголов -ЫВА- / -ИВА-",
-      "explanation": "В глаголах пишется суффикс -ЫВА- / -ИВА-, если в форме 1-го лица единственного числа («я») суффикс сохраняется и оканчивается на -ЫВАЮ / -ИВАЮ (например: рассматривать — рассматриваю)."
-    },
+
     {
       "id": "SUF_EK_IK",
       "title": "Суффиксы существительных -ЕК / -ИК",
@@ -9904,7 +9900,7 @@
       "correctForm": "приступить (к работе)",
       "word": "пр_ступить (к работе)",
       "missingLetter": "и",
-      "ruleExplanation": "",
+      "ruleExplanation": "Корень от слова дьяк",
       "wordPart": "PREFIX",
       "ruleId": "PRE_PRE_PRI",
       "options": [
@@ -10233,7 +10229,7 @@
       "wordPart": "PREFIX",
       "ruleId": "PRE_I_Y",
       "options": [
-        "и",
+        "е",
         "ы"
       ],
       "rate": 0.5
@@ -10858,9 +10854,9 @@
       "correctForm": "заведовать",
       "word": "завед_вать",
       "missingLetter": "о",
-      "ruleExplanation": "",
+      "ruleExplanation": "ЗаведУю-завдОвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10872,9 +10868,9 @@
       "correctForm": "исследовать",
       "word": "исслед_вать",
       "missingLetter": "о",
-      "ruleExplanation": "",
+      "ruleExplanation": "ИсследУю-исследОвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10886,9 +10882,9 @@
       "correctForm": "воевать",
       "word": "во_вать",
       "missingLetter": "е",
-      "ruleExplanation": "",
+      "ruleExplanation": "ВоЮю-воЕвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -10900,9 +10896,9 @@
       "correctForm": "ночевать",
       "word": "ноч_вать",
       "missingLetter": "е",
-      "ruleExplanation": "",
+      "ruleExplanation": "НочУю-ночЕвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о"
@@ -10913,9 +10909,9 @@
       "correctForm": "пробовать (на вкус)",
       "word": "проб_вать (на вкус)",
       "missingLetter": "о",
-      "ruleExplanation": "",
+      "ruleExplanation": "ПробУю-пробОвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10927,9 +10923,9 @@
       "correctForm": "командовать",
       "word": "команд_вать",
       "missingLetter": "о",
-      "ruleExplanation": "",
+      "ruleExplanation": "КомандУю-командОвать",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10943,7 +10939,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10957,7 +10953,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10971,7 +10967,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -10985,7 +10981,7 @@
       "missingLetter": "е",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -10999,7 +10995,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11013,7 +11009,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11027,7 +11023,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11041,7 +11037,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11055,7 +11051,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11069,7 +11065,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11083,7 +11079,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11097,7 +11093,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о"
@@ -11110,7 +11106,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о"
@@ -11123,7 +11119,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о",
@@ -11137,7 +11133,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о",
@@ -11151,7 +11147,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о",
@@ -11165,7 +11161,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и"
@@ -11178,7 +11174,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11192,7 +11188,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "ы"
@@ -11205,7 +11201,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11219,7 +11215,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11233,7 +11229,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11247,7 +11243,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11261,7 +11257,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и"
@@ -11274,7 +11270,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11288,7 +11284,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11302,7 +11298,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "ы"
@@ -11315,7 +11311,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "ы"
@@ -11328,7 +11324,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11342,7 +11338,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11356,7 +11352,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11370,7 +11366,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11384,7 +11380,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11398,7 +11394,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11412,7 +11408,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11426,7 +11422,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11440,7 +11436,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11454,7 +11450,7 @@
       "missingLetter": "и",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "и",
@@ -11468,7 +11464,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -11482,7 +11478,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",
@@ -13082,7 +13078,7 @@
       "missingLetter": "о",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_OVA_EVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA",
       "options": [
         "а",
         "о"
@@ -13095,7 +13091,7 @@
       "missingLetter": "ы",
       "ruleExplanation": "",
       "wordPart": "SUFFIX",
-      "ruleId": "SUF_YVA_IVA",
+      "ruleId": "SUF_OVA_EVA_YVA_IVA_YVA_IVA",
       "options": [
         "е",
         "о",

@@ -28,6 +28,7 @@ import com.example.meow.ui.common.loadRateOrNull
 import com.example.meow.ui.common.pickNextIndex
 import com.example.meow.ui.common.saveRate
 import com.example.meow.ui.common.addMistake
+import com.example.meow.ui.common.AnsweredEntry
 
 data class AccentCard(
     val word: String,
@@ -67,6 +68,10 @@ fun AccentScreen(
     var isChecked by remember { mutableStateOf(false) }
     var isCorrect by remember { mutableStateOf(false) }
     var showRule by remember { mutableStateOf(false) }
+
+    val history = remember { mutableStateListOf<AnsweredEntry<Int>>() }
+    var viewPos by remember { mutableIntStateOf(0) }
+
     var currentStreak by remember { mutableIntStateOf(0) }
 
     val currentCard = if (wordsList.isNotEmpty()) wordsList[currentIndex] else null
@@ -75,6 +80,9 @@ fun AccentScreen(
         EmptyState("Слова для ударений не найдены")
         return
     }
+    val reviewing = isChecked && viewPos < history.lastIndex
+    val shownCard = if (reviewing) wordsList[history[viewPos].cardIndex] else currentCard
+    val shownSelected: Int? = if (reviewing) history[viewPos].answer else selectedVowelIndex
 
     // adaptive font size
     val wordLength = currentCard.word.length
@@ -103,6 +111,10 @@ fun AccentScreen(
                 if (selectedVowelIndex != null) {
                     isCorrect = (selectedVowelIndex == currentCard.stressedIndex)
                     isChecked = true
+
+                    history.add(AnsweredEntry(currentIndex, selectedVowelIndex!!))
+                    if (history.size > 5) history.removeAt(0)
+                    viewPos = history.lastIndex
 
                     val oldRate = currentCard.rate
                     val newRate = calcNewRate(currentCard.rate, isCorrect)
@@ -133,7 +145,11 @@ fun AccentScreen(
                 isChecked = false
                 showRule = false
             }
-        }
+        },
+        canPrev = isChecked && viewPos > 0,
+        canNext = isChecked && viewPos < history.lastIndex,
+        onPrev = { if (viewPos > 0) { viewPos--; showRule = false } },
+        onNext = { if (viewPos < history.lastIndex) { viewPos++; showRule = false } }
     ) {
         val vowels = setOf('а', 'е', 'ё', 'и', 'о', 'у', 'ы', 'э', 'ю', 'я', 'А', 'Е', 'Ё', 'И', 'О', 'У', 'Ы', 'Э', 'Ю', 'Я')
 
@@ -144,18 +160,20 @@ fun AccentScreen(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.Center
         ) {
-            currentCard.word.forEachIndexed { index, char ->
+            shownCard.word.forEachIndexed { index, char ->
                 val isVowel = vowels.contains(char)
 
                 if (isVowel) {
-                    val isSelected = selectedVowelIndex == index
-                    val isThisStressed = (index == currentCard.stressedIndex)
+                    val isSelected = shownSelected == index
+                    val isThisStressed = (index == shownCard.stressedIndex)
+                    val isHighlighted = isSelected || (!reviewing && isChecked && isThisStressed)
 
                     // Определяем цвета фона и текста
                     val backgroundColor = when {
+                        reviewing -> if (isSelected) Color(0xFFEDE7F6) else Color.Transparent
                         isChecked -> {
-                            if (isThisStressed) Color(0xFFE8F5E9) // Зеленый фон для правильной
-                            else if (isSelected) Color(0xFFFFEBEE) // Красный фон для ошибки
+                            if (isThisStressed) Color(0xFFE8F5E9) // green
+                            else if (isSelected) Color(0xFFFFEBEE) // red
                             else Color.Transparent
                         }
                         else -> {
@@ -164,6 +182,7 @@ fun AccentScreen(
                     }
 
                     val textColor = when {
+                        reviewing -> if (isSelected) TrainerColors.Primary else Color(0xFF383838)
                         isChecked -> {
                             if (isThisStressed) TrainerColors.Correct
                             else if (isSelected) TrainerColors.Wrong
@@ -191,8 +210,8 @@ fun AccentScreen(
                         contentAlignment = Alignment.Center
                     ) {
                         Text(
-                            text = if (isSelected || (isChecked && isThisStressed)) char.toString().uppercase() else char.toString().lowercase(),
-                            fontSize = if (isSelected || (isChecked && isThisStressed)) selectedAdaptiveSize else adaptiveFontSize,
+                            text = if (isHighlighted) char.toString().uppercase() else char.toString().lowercase(),
+                            fontSize = if (isHighlighted) selectedAdaptiveSize else adaptiveFontSize,
                             fontWeight = FontWeight.Bold,
                             color = textColor,
                             modifier = Modifier.padding(horizontal = 0.dp)

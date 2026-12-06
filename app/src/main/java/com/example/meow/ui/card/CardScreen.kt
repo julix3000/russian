@@ -27,6 +27,7 @@ import com.example.meow.ui.common.loadRateOrNull
 import com.example.meow.ui.common.pickNextIndex
 import com.example.meow.ui.common.saveRate
 import com.example.meow.ui.common.addMistake
+import com.example.meow.ui.common.AnsweredEntry
 
 data class WordCard(
     val word: String,
@@ -70,6 +71,8 @@ fun CardScreen(
     var isCorrect by remember { mutableStateOf(false) }
     var showRule by remember { mutableStateOf(false) }
 
+    val history = remember { mutableStateListOf<AnsweredEntry<String>>() }
+    var viewPos by remember { mutableIntStateOf(0) }
     // Counters
     var currentStreak by remember { mutableIntStateOf(0) }
 
@@ -79,6 +82,9 @@ fun CardScreen(
         EmptyState("Слова для выбранных разделов не найдены")
         return
     }
+    val reviewing = isChecked && viewPos < history.lastIndex
+    val shownCard = if (reviewing) wordsList[history[viewPos].cardIndex] else currentCard
+    val shownAnswer: String? = if (reviewing) history[viewPos].answer else selectedOption
 
     TrainerScreen(
         currentIndex = currentIndex,
@@ -94,6 +100,10 @@ fun CardScreen(
                 if (selectedOption != null) {
                     isCorrect = selectedOption!!.trim().equals(currentCard.missingLetter.trim(), ignoreCase = true)
                     isChecked = true
+
+                    history.add(AnsweredEntry(currentIndex, selectedOption!!))
+                    if (history.size > 5) history.removeAt(0)
+                    viewPos = history.lastIndex
 
                     val oldRate = currentCard.rate
                     val newRate = calcNewRate(currentCard.rate, isCorrect)
@@ -124,9 +134,13 @@ fun CardScreen(
                 isChecked = false
                 showRule = false
             }
-        }
+        },
+        canPrev = isChecked && viewPos > 0,
+        canNext = isChecked && viewPos < history.lastIndex,
+        onPrev = { if (viewPos > 0) { viewPos--; showRule = false } },
+        onNext = { if (viewPos < history.lastIndex) { viewPos++; showRule = false } }
     ) {
-        val wordLength = currentCard.word.length
+        val wordLength = shownCard.word.length
         val adaptiveFontSize = when {
             wordLength > 17 -> 23.sp
             wordLength > 13 -> 26.sp
@@ -146,9 +160,9 @@ fun CardScreen(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.Center
         ) {
-            val underscoreIndex = currentCard.word.indexOf('_').let { if (it == -1) 0 else it }
-            val partBefore = if (currentCard.word.contains('_')) currentCard.word.substring(0, underscoreIndex) else currentCard.word
-            val partAfter = if (currentCard.word.contains('_')) currentCard.word.substring(underscoreIndex + 1) else ""
+            val underscoreIndex = shownCard.word.indexOf('_').let { if (it == -1) 0 else it }
+            val partBefore = if (shownCard.word.contains('_')) shownCard.word.substring(0, underscoreIndex) else shownCard.word
+            val partAfter = if (shownCard.word.contains('_')) shownCard.word.substring(underscoreIndex + 1) else ""
 
             Text(
                 text = partBefore,
@@ -174,17 +188,17 @@ fun CardScreen(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = if (isChecked) {
-                        currentCard.missingLetter.uppercase()
-                    } else {
-                        selectedOption?.uppercase() ?: "_"
+                    text = when {
+                        reviewing -> shownAnswer?.uppercase() ?: "_"
+                        isChecked -> currentCard.missingLetter.uppercase()
+                        else -> selectedOption?.uppercase() ?: "_"
                     },
                     fontSize = adaptiveFontSize,
                     fontWeight = FontWeight.Bold,
-                    color = if (isChecked) {
-                        if (isCorrect) TrainerColors.Correct else TrainerColors.Wrong
-                    } else {
-                        TrainerColors.Primary
+                    color = when {
+                        reviewing -> TrainerColors.Primary
+                        isChecked -> if (isCorrect) TrainerColors.Correct else TrainerColors.Wrong
+                        else -> TrainerColors.Primary
                     },
                     modifier = Modifier.padding(horizontal = 6.dp)
                 )
@@ -207,7 +221,7 @@ fun CardScreen(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.Center
             ) {
-                currentCard.options.forEach { option ->
+                shownCard.options.forEach { option ->
                     val isSelected = selectedOption == option
                     Button(
                         onClick = { selectedOption = option },
@@ -234,12 +248,13 @@ fun CardScreen(
         if (isChecked) {
             CheckedResult(
                 isCorrect = isCorrect,
-                rate = currentCard.rate,
-                ruleTitle = currentCard.ruleTitle,
-                ruleExplanation = currentCard.ruleExplanation,
+                rate = shownCard.rate,
+                ruleTitle = shownCard.ruleTitle,
+                ruleExplanation = shownCard.ruleExplanation,
                 showRule = showRule,
                 onToggleRule = { showRule = !showRule },
-                resultFontSize = 16.sp
+                resultFontSize = 16.sp,
+                showResult = !reviewing
             )
         }
     }

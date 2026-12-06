@@ -81,7 +81,7 @@ fun MainScreen(
                     )
 
                     CategoryCard(
-                        title = "Корни",
+                        title = "Корни-№9",
                         isSelected = rootsSelected,
                         onClick = {
                             rootsSelected = !rootsSelected
@@ -90,7 +90,7 @@ fun MainScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     CategoryCard(
-                        title = "Приставки",
+                        title = "Задание 10",
                         isSelected = prefixesSelected,
                         onClick = {
                             prefixesSelected = !prefixesSelected
@@ -99,7 +99,7 @@ fun MainScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     CategoryCard(
-                        title = "Суффиксы",
+                        title = "Суффиксы-№11",
                         isSelected = suffixesSelected,
                         onClick = {
                             suffixesSelected = !suffixesSelected

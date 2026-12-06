@@ -17,6 +17,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.meow.ui.common.TrainerColors
 import kotlin.math.min
 import kotlin.math.round
 import kotlin.random.Random
@@ -60,7 +61,7 @@ fun EmptyState(text: String) {
     }
 }
 
-
+data class AnsweredEntry<T>(val cardIndex: Int, val answer: T)
 @Composable
 fun TrainerScreen(
     currentIndex: Int,
@@ -72,6 +73,12 @@ fun TrainerScreen(
     isChecked: Boolean,
     canSubmit: Boolean,
     onActionClick: () -> Unit,
+
+    canPrev: Boolean,
+    canNext: Boolean,
+    onPrev: () -> Unit,
+    onNext: () -> Unit,
+
     cardContent: @Composable ColumnScope.() -> Unit
 ) {
     Surface(
@@ -91,31 +98,28 @@ fun TrainerScreen(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
+                Column(horizontalAlignment = Alignment.Start) {
+                    Text(
+                        text = "Подряд: $currentStreak",
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = TrainerColors.Primary
+                    )
+                    Text(
+                        text = "Рекорд: $maxStreak",
+                        fontSize = 11.sp,
+                        color = Color.Gray
+                    )
+                }
 
-                // series counter
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                    verticalAlignment = Alignment.CenterVertically
+                TextButton(
+                    onClick = onBack,
+                    contentPadding = PaddingValues(4.dp)
                 ) {
-                    Column(horizontalAlignment = Alignment.End) {
-                        Text(
-                            text = "Подряд: $currentStreak",
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = TrainerColors.Primary
-                        )
-                        Text(
-                            text = "Рекорд: $maxStreak",
-                            fontSize = 11.sp,
-                            color = Color.Gray
-                        )
-                    }
-
-                    TextButton(onClick = onBack, contentPadding = PaddingValues(4.dp)) {
-                        Text(text = "Выход", color = TrainerColors.Primary)
-                    }
+                    Text(text = "Выход", color = TrainerColors.Primary)
                 }
             }
+
 
             // Main card
             Column(
@@ -147,25 +151,35 @@ fun TrainerScreen(
                 }
             }
 
-            // aply button
-            Button(
-                onClick = onActionClick,
-                enabled = isChecked || canSubmit,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(56.dp),
-                shape = RoundedCornerShape(12.dp),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = TrainerColors.Primary,
-                    disabledContainerColor = Color(0xFFE0E0E0)
-                )
+            // aply and < >  buttons
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                Text(
-                    text = if (!isChecked) "Ответить" else "Следующее слово",
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = Color.White
-                )
+                NavButton("<", canPrev, onPrev)
+
+                Button(
+                    onClick = onActionClick,
+                    enabled = isChecked || canSubmit,
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(56.dp),
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = TrainerColors.Primary,
+                        disabledContainerColor = Color(0xFFE0E0E0)
+                    )
+                ) {
+                    Text(
+                        text = if (!isChecked) "Ответить" else "Следующее слово",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Color.White
+                    )
+                }
+
+                NavButton(">", canNext, onNext)
             }
         }
     }
@@ -182,20 +196,9 @@ fun CheckedResult(
     showRule: Boolean,
     onToggleRule: () -> Unit,
     resultFontSize: TextUnit = 16.sp,
-    ruleNoun: String = "правило"
+    ruleNoun: String = "правило",
+    showResult: Boolean = true
 ) {
-    val resultColor = if (isCorrect) TrainerColors.Correct else TrainerColors.Wrong
-    val resultText = if (isCorrect) "Правильно! $rate" else "Неверно $rate"
-
-    Text(
-        text = resultText,
-        fontSize = resultFontSize,
-        fontWeight = FontWeight.Bold,
-        color = resultColor,
-        textAlign = TextAlign.Center
-    )
-
-    Spacer(modifier = Modifier.height(16.dp))
 
     if (ruleTitle != "") {
         OutlinedButton(
@@ -244,5 +247,37 @@ fun CheckedResult(
                 )
             }
         }
+    }
+     if (showResult) {
+         val resultColor = if (isCorrect) TrainerColors.Correct else TrainerColors.Wrong
+         val resultText = if (isCorrect) "Правильно! $rate" else "Неверно $rate"
+
+         Text(
+             text = resultText,
+             fontSize = resultFontSize,
+             fontWeight = FontWeight.Bold,
+             color = resultColor,
+             textAlign = TextAlign.Center
+         )
+         Spacer(modifier = Modifier.height(16.dp))
+     }
+}
+
+@Composable
+private fun NavButton(label: String, enabled: Boolean, onClick: () -> Unit) {
+    Button(
+        onClick = onClick,
+        enabled = enabled,
+        modifier = Modifier.size(width = 48.dp, height = 56.dp),
+        contentPadding = PaddingValues(0.dp),
+        shape = RoundedCornerShape(12.dp),
+        colors = ButtonDefaults.buttonColors(
+            containerColor = TrainerColors.Primary,
+            contentColor = Color.White,
+            disabledContainerColor = Color(0xFFEDE7F6),
+            disabledContentColor = Color(0xFFB39DDB)
+        )
+    ) {
+        Text(label, fontSize = 20.sp, fontWeight = FontWeight.Bold)
     }
 }
