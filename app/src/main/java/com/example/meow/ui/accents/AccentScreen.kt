@@ -166,11 +166,10 @@ fun AccentScreen(
                 if (isVowel) {
                     val isSelected = shownSelected == index
                     val isThisStressed = (index == shownCard.stressedIndex)
-                    val isHighlighted = isSelected || (!reviewing && isChecked && isThisStressed)
+                    val isHighlighted = isSelected || (isChecked && isThisStressed)
 
                     // Определяем цвета фона и текста
                     val backgroundColor = when {
-                        reviewing -> if (isSelected) Color(0xFFEDE7F6) else Color.Transparent
                         isChecked -> {
                             if (isThisStressed) Color(0xFFE8F5E9) // green
                             else if (isSelected) Color(0xFFFFEBEE) // red
@@ -182,7 +181,6 @@ fun AccentScreen(
                     }
 
                     val textColor = when {
-                        reviewing -> if (isSelected) TrainerColors.Primary else Color(0xFF383838)
                         isChecked -> {
                             if (isThisStressed) TrainerColors.Correct
                             else if (isSelected) TrainerColors.Wrong

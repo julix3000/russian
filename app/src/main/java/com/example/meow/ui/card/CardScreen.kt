@@ -85,6 +85,11 @@ fun CardScreen(
     val reviewing = isChecked && viewPos < history.lastIndex
     val shownCard = if (reviewing) wordsList[history[viewPos].cardIndex] else currentCard
     val shownAnswer: String? = if (reviewing) history[viewPos].answer else selectedOption
+    val shownCorrect = if (reviewing) {
+        shownAnswer.orEmpty().trim().equals(shownCard.missingLetter.trim(), ignoreCase = true)
+    } else {
+        isCorrect
+    }
 
     TrainerScreen(
         currentIndex = currentIndex,
@@ -188,17 +193,13 @@ fun CardScreen(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = when {
-                        reviewing -> shownAnswer?.uppercase() ?: "_"
-                        isChecked -> currentCard.missingLetter.uppercase()
-                        else -> selectedOption?.uppercase() ?: "_"
-                    },
+                    text = if (isChecked) shownCard.missingLetter.uppercase() else selectedOption?.uppercase() ?: "_",
                     fontSize = adaptiveFontSize,
                     fontWeight = FontWeight.Bold,
-                    color = when {
-                        reviewing -> TrainerColors.Primary
-                        isChecked -> if (isCorrect) TrainerColors.Correct else TrainerColors.Wrong
-                        else -> TrainerColors.Primary
+                    color = if (isChecked) {
+                        if (shownCorrect) TrainerColors.Correct else TrainerColors.Wrong
+                    } else {
+                        TrainerColors.Primary
                     },
                     modifier = Modifier.padding(horizontal = 6.dp)
                 )
