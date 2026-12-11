@@ -613,7 +613,7 @@
       "wordPart": "ROOT",
       "ruleId": "",
       "options": [
-        "у",
+        "и",
         "ю"
       ],
       "rate": 0.5
@@ -14773,6 +14773,448 @@
       "options": [
         "е",
         "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "авангард",
+      "word": "_вангард",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "авангард",
+      "word": "ав_нгард",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "авангард",
+      "word": "_вангард",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "абонемент",
+      "word": "абон_мент",
+      "missingLetter": "е",
+      "ruleExplanation": "???",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бойкот",
+      "word": "б_йкот",
+      "missingLetter": "о",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дефицит",
+      "word": "деф_цит",
+      "missingLetter": "и",
+      "ruleExplanation": "???",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дилетант",
+      "word": "д_летант",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дилетант",
+      "word": "дил_тант",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "кардинальный",
+      "word": "кард_нальный",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "корифей",
+      "word": "кор_фей",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "катакомба",
+      "word": "к_такомба",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "катастрофа",
+      "word": "к_тастрофа",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "мораторий",
+      "word": "мор_торий",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "магнетизм",
+      "word": "м_гнетизм",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "магнетизм",
+      "word": "магн_тизм",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "макулатура",
+      "word": "м_кулатура",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "макулатура",
+      "word": "макул_тура",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "меценат",
+      "word": "м_ценат",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "меценат",
+      "word": "мец_нат",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "наваждение",
+      "word": "н_важдение",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "ностальгия",
+      "word": "н_стальгия",
+      "missingLetter": "о",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "ностальгия",
+      "word": "ност_льгия",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "палисадник",
+      "word": "п_лисадник",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "поролон",
+      "word": "п_ролон",
+      "missingLetter": "о",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "поролон",
+      "word": "пор_лон",
+      "missingLetter": "о",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предварять",
+      "word": "пр_дварять",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предварять",
+      "word": "предв_рять",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прецедент",
+      "word": "прец_дент",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "привередливый",
+      "word": "пр_вередливый",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "привередливый",
+      "word": "прив_редливый",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приоритет",
+      "word": "приор_тет",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "суверенитет",
+      "word": "суверен_тет",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "филармония",
+      "word": "ф_лармония",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "филармония",
+      "word": "фил_рмония",
+      "missingLetter": "а",
+      "ruleExplanation": "",
+      "wordPart": "ROOT",
+      "ruleId": "ROOT_VOC",
+      "options": [
+        "а",
+        "о"
       ],
       "rate": 0.5
     },
