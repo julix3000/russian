@@ -12852,6 +12852,630 @@
       "rate": 0.5
     },
     {
+      "correctForm": "первенство",
+      "word": "перв_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "нищенство",
+      "word": "нищ_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "главенство",
+      "word": "глав_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "равенство",
+      "word": "рав_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "ен входит в основу",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бешенство",
+      "word": "беш_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "ен входит в основу",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "священство",
+      "word": "свящ_нство",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "большинство",
+      "word": "больш_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "меньшинство",
+      "word": "меньш_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "старшинство",
+      "word": "старш_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сестринство",
+      "word": "сестр_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "исключение",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "достоинство",
+      "word": "досто_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "достойный, суф. -ств-",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "таинство",
+      "word": "та_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "тайна, суф. -ств-",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "воинство",
+      "word": "во_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "воин, суф. -ств-",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "единство",
+      "word": "единство",
+      "missingLetter": "и",
+      "ruleExplanation": "един-, суф. -ств-",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "материнство",
+      "word": "матер_нство",
+      "missingLetter": "и",
+      "ruleExplanation": "ударение на И",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_ENSTV_INSTV",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "резкий",
+      "word": "рез_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дерзкий",
+      "word": "дерз_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "мерзкий",
+      "word": "мерз_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "низкий",
+      "word": "низ_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "узкий",
+      "word": "уз_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "близкий",
+      "word": "близ_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "скользкий",
+      "word": "скольз_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "вязкий",
+      "word": "вяз_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "немецкий",
+      "word": "немец_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "ткацкий",
+      "word": "ткац_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "рыбацкий",
+      "word": "рыбац_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "казацкий",
+      "word": "казац_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "молодецкий",
+      "word": "молодец_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "кулацкий",
+      "word": "кулац_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бедняцкий",
+      "word": "бедняц_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "плотницкий",
+      "word": "плотниц_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "турецкий",
+      "word": "турец_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "грецкий",
+      "word": "грец_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "горняцкий",
+      "word": "горняц_кий",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "французский",
+      "word": "француз_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "кавказский",
+      "word": "кавказ_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "киргизский",
+      "word": "киргиз_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "матросский",
+      "word": "матрос_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "черкесский",
+      "word": "черкес_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "белорусский",
+      "word": "белорусский",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "одесский",
+      "word": "одес_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "гигантский",
+      "word": "гигант_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "флотский",
+      "word": "флот_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "ц",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "туристский",
+      "word": "турист_кий",
+      "missingLetter": "с",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "узбекский",
+      "word": "узбе_ский",
+      "missingLetter": "к",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "к",
+        "ц"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "таджикский",
+      "word": "таджи_ский",
+      "missingLetter": "к",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "к",
+        "ц"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "иракский",
+      "word": "ира_ский",
+      "missingLetter": "к",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "к",
+        "ц"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "угличский",
+      "word": "углич_ский",
+      "missingLetter": "-",
+      "ruleExplanation": "",
+      "wordPart": "SUFFIX",
+      "ruleId": "SUF_K_SK",
+      "options": [
+        "-",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
       "correctForm": "(океаническая) косатка",
       "word": "(океаническая) к_сатка",
       "missingLetter": "о",
