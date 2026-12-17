@@ -15854,6 +15854,630 @@
         "о"
       ],
       "rate": 0.5
+    },
+    {
+      "correctForm": "сделать",
+      "word": "_делать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сжечь",
+      "word": "_жечь",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сбрить",
+      "word": "_брить",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сгинуть",
+      "word": "_гинуть",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сдвинуть",
+      "word": "_двинуть",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сдача",
+      "word": "_дача",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- в русском языке не существует, пишется только С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "несгораемый",
+      "word": "не_гораемый",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- не существует: здесь две приставки НЕ- и С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "несдержанный",
+      "word": "не_держанный",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставки З- не существует: здесь две приставки НЕ- и С-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "чересчур",
+      "word": "чере_чур",
+      "missingLetter": "с",
+      "ruleExplanation": "В приставке черес- перед глухим согласным Ч пишется буква С.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "здесь",
+      "word": "_десь",
+      "missingLetter": "з",
+      "ruleExplanation": "Слово-исключение: буква З входит в состав корня (приставки здесь нет).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "здание",
+      "word": "_дание",
+      "missingLetter": "з",
+      "ruleExplanation": "Слово-исключение: буква З входит в состав корня (приставки здесь нет).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "здоровье",
+      "word": "_доровье",
+      "missingLetter": "з",
+      "ruleExplanation": "Слово-исключение: буква З входит в состав корня (приставки здесь нет).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "ни зги",
+      "word": "ни _ги",
+      "missingLetter": "з",
+      "ruleExplanation": "Слово-исключение: буква З входит в состав корня (приставки здесь нет).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подтащить",
+      "word": "по_тащить",
+      "missingLetter": "д",
+      "ruleExplanation": "Неизменяемая приставка ПОД- всегда пишется с буквой Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подкинуть",
+      "word": "по_кинуть",
+      "missingLetter": "д",
+      "ruleExplanation": "Неизменяемая приставка ПОД- всегда пишется с буквой Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "надстроить",
+      "word": "на_строить",
+      "missingLetter": "д",
+      "ruleExplanation": "Неизменяемая приставка НАД- всегда пишется с буквой Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "надкусить",
+      "word": "на_кусить",
+      "missingLetter": "д",
+      "ruleExplanation": "Неизменяемая приставка НАД- всегда пишется с буквой Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "отгадать",
+      "word": "о_гадать",
+      "missingLetter": "т",
+      "ruleExplanation": "Неизменяемая приставка ОТ- всегда пишется с буквой Т.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "отбросить",
+      "word": "о_бросить",
+      "missingLetter": "т",
+      "ruleExplanation": "Неизменяемая приставка ОТ- всегда пишется с буквой Т.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предчувствие",
+      "word": "пре_чувствие",
+      "missingLetter": "д",
+      "ruleExplanation": "Неизменяемая приставка ПРЕД- всегда пишется с буквой Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "обтесать",
+      "word": "о_тесать",
+      "missingLetter": "б",
+      "ruleExplanation": "Неизменяемая приставка ОБ- всегда пишется с буквой Б.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "б",
+        "п"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прародители",
+      "word": "пр_родители",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении «первоначальный, древний, прямой предок».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прародина",
+      "word": "пр_родина",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении «первоначальный, древний».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "праязык",
+      "word": "пр_язык",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении «первоначальный, древний».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прадедушка",
+      "word": "пр_дедушка",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении степени прямого родства.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прабабушка",
+      "word": "пр_бабушка",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении степени прямого родства.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "праславянский",
+      "word": "пр_славянский",
+      "missingLetter": "а",
+      "ruleExplanation": "Приставка ПРА- пишется в значении «древний, исконный».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прообраз",
+      "word": "пр_образ",
+      "missingLetter": "о",
+      "ruleExplanation": "Пишется приставка ПРО- (нет значения «древний предок»).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "проректор",
+      "word": "пр_ректор",
+      "missingLetter": "о",
+      "ruleExplanation": "Пишется приставка ПРО- в значении «заместитель».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пророссийский",
+      "word": "пр_российский",
+      "missingLetter": "о",
+      "ruleExplanation": "Пишется приставка ПРО- в значении «сторонник чего-либо».",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "провидец",
+      "word": "пр_видец",
+      "missingLetter": "о",
+      "ruleExplanation": "Пишется неизменяемая приставка ПРО-.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "позапрошлый",
+      "word": "поз_прошлый",
+      "missingLetter": "а",
+      "ruleExplanation": "Неизменяемая приставка ЗА- всегда пишется с буквой А.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "позавчера",
+      "word": "поз_вчера",
+      "missingLetter": "а",
+      "ruleExplanation": "Неизменяемая приставка ЗА- всегда пишется с буквой А.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подозвать",
+      "word": "под_звать",
+      "missingLetter": "о",
+      "ruleExplanation": "Неизменяемая приставка ПОДО- всегда пишется с буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "надорвать",
+      "word": "над_рвать",
+      "missingLetter": "о",
+      "ruleExplanation": "Неизменяемая приставка НАДО- всегда пишется с буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "обогнать",
+      "word": "об_гнать",
+      "missingLetter": "о",
+      "ruleExplanation": "Неизменяемая приставка ОБО- всегда пишется с буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "поникнуть",
+      "word": "п_никнуть",
+      "missingLetter": "о",
+      "ruleExplanation": "Неизменяемая приставка ПО- всегда пишется с буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дезориентация",
+      "word": "д_зориентация",
+      "missingLetter": "е",
+      "ruleExplanation": "Иноязычная приставка ДЕЗ- пишется с буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дезинформация",
+      "word": "д_зинформация",
+      "missingLetter": "е",
+      "ruleExplanation": "Иноязычная приставка ДЕЗ- пишется с буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "деквалификация",
+      "word": "д_квалификация",
+      "missingLetter": "е",
+      "ruleExplanation": "Иноязычная приставка ДЕ- пишется с буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дисбаланс",
+      "word": "д_сбаланс",
+      "missingLetter": "и",
+      "ruleExplanation": "Иноязычная приставка ДИС- пишется с буквой И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дисквалификация",
+      "word": "д_сквалификация",
+      "missingLetter": "и",
+      "ruleExplanation": "Иноязычная приставка ДИС- пишется с буквой И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дизъюнкция",
+      "word": "д_зъюнкция",
+      "missingLetter": "и",
+      "ruleExplanation": "Иноязычная приставка ДИЗ- пишется с буквой И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контригра",
+      "word": "контр_гра",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки КОНТР- начальная И корня сохраняется и не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "субинспектор",
+      "word": "су_инспектор",
+      "missingLetter": "б",
+      "ruleExplanation": "Иноязычная приставка СУБ- всегда пишется с буквой Б.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "б",
+        "п"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "постинфарктный",
+      "word": "пос_инфарктный",
+      "missingLetter": "т",
+      "ruleExplanation": "Иноязычная приставка ПОСТ- пишется с непроизносимой согласной Т.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "д",
+        "т"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трансъевропейский",
+      "word": "тран_ъевропейский",
+      "missingLetter": "с",
+      "ruleExplanation": "Иноязычная приставка ТРАНС- всегда пишется с буквой С.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "экстраординарный",
+      "word": "экстр_ординарный",
+      "missingLetter": "а",
+      "ruleExplanation": "Иноязычная приставка ЭКСТРА- всегда пишется с буквой А на конце.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
     }
   ]
 }
