@@ -10404,58 +10404,6 @@
       "rate": 0.5
     },
     {
-      "correctForm": "надстроить",
-      "word": "н_дстроить",
-      "missingLetter": "а",
-      "ruleExplanation": "",
-      "wordPart": "PREFIX",
-      "ruleId": "PRE_UNCHANGING",
-      "options": [
-        "а",
-        "о"
-      ],
-      "rate": 0.5
-    },
-    {
-      "correctForm": "прочитать",
-      "word": "пр_читать",
-      "missingLetter": "о",
-      "ruleExplanation": "",
-      "wordPart": "PREFIX",
-      "ruleId": "PRE_UNCHANGING",
-      "options": [
-        "а",
-        "о"
-      ],
-      "rate": 0.5
-    },
-    {
-      "correctForm": "переписать",
-      "word": "п_реписать",
-      "missingLetter": "е",
-      "ruleExplanation": "",
-      "wordPart": "PREFIX",
-      "ruleId": "PRE_UNCHANGING",
-      "options": [
-        "е",
-        "и"
-      ],
-      "rate": 0.5
-    },
-    {
-      "correctForm": "предположить",
-      "word": "пр_дположить",
-      "missingLetter": "е",
-      "ruleExplanation": "",
-      "wordPart": "PREFIX",
-      "ruleId": "PRE_UNCHANGING",
-      "options": [
-        "е",
-        "и"
-      ],
-      "rate": 0.5
-    },
-    {
       "correctForm": "подъезд",
       "word": "под_езд",
       "missingLetter": "ъ",
@@ -15852,6 +15800,45 @@
       "options": [
         "а",
         "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прочитать",
+      "word": "пр_читать",
+      "missingLetter": "о",
+      "ruleExplanation": "",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "а",
+        "о"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "переписать",
+      "word": "п_реписать",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предположить",
+      "word": "пр_дположить",
+      "missingLetter": "е",
+      "ruleExplanation": "",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_UNCHANGING",
+      "options": [
+        "е",
+        "и"
       ],
       "rate": 0.5
     },
