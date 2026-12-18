@@ -17661,6 +17661,1307 @@
         "и"
       ],
       "rate": 0.5
+    },
+    {
+      "correctForm": "взимать",
+      "word": "вз_мать",
+      "missingLetter": "и",
+      "ruleExplanation": "Слово-исключение: после русской приставки ВЗ- на согласный пишется И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "взимание",
+      "word": "вз_мание",
+      "missingLetter": "и",
+      "ruleExplanation": "Слово-исключение (от «взимать»): после русской приставки ВЗ- пишется И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "изымать",
+      "word": "из_мать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ИЗ- на согласный начальная И корня меняется на Ы (исключение только «взимать»).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "отымать",
+      "word": "от_мать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ОТ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подымать",
+      "word": "под_мать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПОД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дезинфекция",
+      "word": "дез_нфекция",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ДЕЗ- буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дезинтеграция",
+      "word": "дез_нтеграция",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ДЕЗ- буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контриск",
+      "word": "контр_ск",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки КОНТР- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контринтуитивный",
+      "word": "контр_нтуитивный",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки КОНТР- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "панисламизм",
+      "word": "пан_сламизм",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ПАН- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "постимпрессионизм",
+      "word": "пост_мпрессионизм",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ПОСТ- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "постиндустриальный",
+      "word": "пост_ндустриальный",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ПОСТ- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "суперигра",
+      "word": "супер_гра",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки СУПЕР- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "суперинтеллект",
+      "word": "супер_нтеллект",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки СУПЕР- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трансиорданский",
+      "word": "транс_орданский",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ТРАНС- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трансиранский",
+      "word": "транс_ранский",
+      "missingLetter": "и",
+      "ruleExplanation": "После иноязычной приставки ТРАНС- начальная И корня не меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "межирригационный",
+      "word": "меж_рригационный",
+      "missingLetter": "и",
+      "ruleExplanation": "После русской приставки МЕЖ- начальная И корня всегда сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сверхимпульсивный",
+      "word": "сверх_мпульсивный",
+      "missingLetter": "и",
+      "ruleExplanation": "После русской приставки СВЕРХ- начальная И корня всегда сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сверхинициативный",
+      "word": "сверх_нициативный",
+      "missingLetter": "и",
+      "ruleExplanation": "После русской приставки СВЕРХ- начальная И корня всегда сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сверхинтуиция",
+      "word": "сверх_нтуиция",
+      "missingLetter": "и",
+      "ruleExplanation": "После русской приставки СВЕРХ- начальная И корня всегда сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "двухигольный",
+      "word": "двух_гольный",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложных словах после числительного ДВУХ- (не приставка!) буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "двухимпульсный",
+      "word": "двух_мпульсный",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложных словах после числительного ДВУХ- (не приставка!) буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трёхимпульсный",
+      "word": "трёх_мпульсный",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложных словах после числительного ТРЁХ- (не приставка!) буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "четырёхискровой",
+      "word": "четырёх_скровой",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложных словах после числительного ЧЕТЫРЁХ- (не приставка!) буква И сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "госимущество",
+      "word": "гос_мущество",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (государственное имущество) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "мединститут",
+      "word": "мед_нститут",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (медицинский институт) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пединститут",
+      "word": "пед_нститут",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (педагогический институт) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "санинспекция",
+      "word": "сан_нспекция",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (санитарная инспекция) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "спортинвентарь",
+      "word": "спорт_нвентарь",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (спортивный инвентарь) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "фининспектор",
+      "word": "фин_нспектор",
+      "missingLetter": "и",
+      "ruleExplanation": "В сложносокращённых словах (финансовый инспектор) начальная И второго корня сохраняется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безынициативный",
+      "word": "без_нициативный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безынвентарный",
+      "word": "без_нвентарный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безыскусственный",
+      "word": "без_скусственный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безысходный",
+      "word": "без_сходный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "небезызвестный",
+      "word": "небез_звестный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "небезынтересный",
+      "word": "небез_нтересный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки БЕЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подыграть",
+      "word": "под_грать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПОД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "подыскать",
+      "word": "под_скать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПОД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предынфарктный",
+      "word": "пред_нфарктный",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПРЕД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предыстория",
+      "word": "пред_стория",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПРЕД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предыюльский",
+      "word": "пред_юльский",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки ПРЕД- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "разыграть",
+      "word": "раз_грать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки РАЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "розыгрыш",
+      "word": "роз_грыш",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки РОЗ- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сызмала",
+      "word": "с_змала",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки С- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сызнова",
+      "word": "с_знова",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки С- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сымпровизировать",
+      "word": "с_мпровизировать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки С- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сыскать",
+      "word": "с_скать",
+      "missingLetter": "ы",
+      "ruleExplanation": "После русской приставки С- на согласный начальная И корня меняется на Ы.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_I_Y",
+      "options": [
+        "и",
+        "ы"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "абъюрация",
+      "word": "аб_юрация",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки АБ- перед буквой Ю.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дизъюнкция",
+      "word": "диз_юнкция",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки ДИЗ- перед буквой Ю.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "интеръекционный",
+      "word": "интер_екционный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки ИНТЕР- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "конъюнктура",
+      "word": "кон_юнктура",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после исторической иноязычной приставки КОН- перед буквой Ю.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контръякобинский",
+      "word": "контр_якобинский",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки КОНТР- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контръярус",
+      "word": "контр_ярус",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки КОНТР- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ""
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "объект",
+      "word": "об_ект",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после исторической иноязычной приставки ОБ- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "субъективный",
+      "word": "суб_ективный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после исторической иноязычной приставки СУБ- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "панъевропейский",
+      "word": "пан_европейский",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после иноязычной приставки ПАН- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "двухъякорный",
+      "word": "двух_якорный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется в сложных словах после числительного ДВУХ- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трёхъядерный",
+      "word": "трёх_ядерный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется в сложных словах после числительного ТРЁХ- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "четырёхъёмкостный",
+      "word": "четырёх_ёмкостный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется в сложных словах после числительного ЧЕТЫРЁХ- перед буквой Ё.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ""
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безъязыкий",
+      "word": "без_языкий",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после русской приставки БЕЗ- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "межъядерный",
+      "word": "меж_ядерный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после русской приставки МЕЖ- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "необъятный",
+      "word": "необ_ятный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после приставки ОБ- перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "неотъемлемый",
+      "word": "неот_емлемый",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после приставки ОТ- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предсъездовский",
+      "word": "предс_ездовский",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после приставки С- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сверхъестественный",
+      "word": "сверх_естественный",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после приставки СВЕРХ- перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "съёжиться",
+      "word": "с_ёжиться",
+      "missingLetter": "ъ",
+      "ruleExplanation": "Разделительный Ъ пишется после приставки С- перед буквой Ё.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "батальон",
+      "word": "батал_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бульон",
+      "word": "бул_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "гильотина",
+      "word": "гил_отина",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "каньон",
+      "word": "кан_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "лосьон",
+      "word": "лос_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "павильон",
+      "word": "павил_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "и",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "почтальон",
+      "word": "почтал_он",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сеньор",
+      "word": "сен_ор",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется внутри корня заимствованного слова перед буквой О.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "и",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "арьергард",
+      "word": "ар_ергард",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Е (не после приставки).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "барельеф",
+      "word": "барел_еф",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Е (не после приставки).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "и",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бурьян",
+      "word": "бур_ян",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "варьировать",
+      "word": "вар_ировать",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой И.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дьяк",
+      "word": "д_як",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "дьявол",
+      "word": "д_явол",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "интерьер",
+      "word": "интер_ер",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Е (слово-ловушка, это не приставка интер-).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "интервью",
+      "word": "интерв_ю",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Ю.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "конферансье",
+      "word": "конферанс_е",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне заимствованного слова перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "мышьяк",
+      "word": "мыш_як",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "портьера",
+      "word": "порт_ера",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пьедестал",
+      "word": "п_едестал",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "ъ",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "фортепьяно",
+      "word": "фортеп_яно",
+      "missingLetter": "ь",
+      "ruleExplanation": "Разделительный Ь пишется в корне слова перед буквой Я.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "и",
+        "ь"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "детясли",
+      "word": "дет_ясли",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (детские ясли) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "главюрист",
+      "word": "глав_юрист",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (главный юрист) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "иняз",
+      "word": "ин_яз",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (иностранный язык) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "облисполком",
+      "word": "обл_исполком",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (областной исполком) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "оргединица",
+      "word": "орг_единица",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (организационная единица) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "спецёмкость",
+      "word": "спец_ёмкость",
+      "missingLetter": "-",
+      "ruleExplanation": "В сложносокращённых словах (специальная ёмкость) разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безаварийный",
+      "word": "без_аварийный",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой А разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "контрудар",
+      "word": "контр_удар",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой У разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "обезопасить",
+      "word": "обез_опасить",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой О разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "разочаровать",
+      "word": "раз_очаровать",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой О разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сагитировать",
+      "word": "с_агитировать",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой А разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "сэкономить",
+      "word": "с_экономить",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой Э разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "трансарктический",
+      "word": "транс_арктический",
+      "missingLetter": "-",
+      "ruleExplanation": "После приставки на согласный перед буквой А разделительный Ъ не пишется.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_SIGN_HARD_SOFT",
+      "options": [
+        "-",
+        "ъ"
+      ],
+      "rate": 0.5
     }
+
   ]
 }
