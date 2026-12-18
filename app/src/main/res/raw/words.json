@@ -16465,6 +16465,489 @@
         "о"
       ],
       "rate": 0.5
+    },
+    {
+      "correctForm": "безвкусица",
+      "word": "бе_вкусица",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным В.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безвозмездный",
+      "word": "бе_возмездный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным В.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безграничный",
+      "word": "бе_граничный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным Г.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "беззаветный",
+      "word": "бе_заветный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным З (удвоение ЗЗ на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "беззащитный",
+      "word": "бе_защитный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным З (удвоение ЗЗ на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безмолвный",
+      "word": "бе_молвный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным М.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "безнадёжный",
+      "word": "бе_надёжный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка БЕЗ- пишется перед звонким согласным Н.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бескрайний",
+      "word": "бе_крайний",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка БЕС- пишется перед глухим согласным К.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бесполезный",
+      "word": "бе_полезный",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка БЕС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бессовестный",
+      "word": "бе_совестный",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка БЕС- пишется перед глухим согласным С (удвоение СС на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бесцельный",
+      "word": "бе_цельный",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка БЕС- пишется перед глухим согласным Ц.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "бесчувственный",
+      "word": "бе_чувственный",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка БЕС- пишется перед глухим согласным Ч.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "воздвигнуть",
+      "word": "во_двигнуть",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ВОЗ- пишется перед звонким согласным Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "воззвание",
+      "word": "во_звание",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ВОЗ- пишется перед звонким согласным З (удвоение ЗЗ на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "возмужать",
+      "word": "во_мужать",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ВОЗ- пишется перед звонким согласным М.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "восклицание",
+      "word": "во_клицание",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ВОС- пишется перед глухим согласным К.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "воспрепятствовать",
+      "word": "во_препятствовать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ВОС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "воссоединение",
+      "word": "во_соединение",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ВОС- пишется перед глухим согласным С (удвоение СС на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "взбудоражить",
+      "word": "в_будоражить",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ВЗ- пишется перед звонким согласным Б.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "вздремнуть",
+      "word": "в_дремнуть",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ВЗ- пишется перед звонким согласным Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "всколыхнуть",
+      "word": "в_колыхнуть",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ВС- пишется перед глухим согласным К.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "всполошиться",
+      "word": "в_полошиться",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ВС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "изгнать",
+      "word": "и_гнать",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ИЗ- пишется перед звонким согласным Г.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "издавна",
+      "word": "и_давна",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ИЗ- пишется перед звонким согласным Д.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "исподтишка",
+      "word": "и_подтишка",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ИС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "исследовать",
+      "word": "и_следовать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ИС- пишется перед глухим согласным С (удвоение СС на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "исчерпать",
+      "word": "и_черпать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ИС- пишется перед глухим согласным Ч.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "ниспослать",
+      "word": "ни_послать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка НИС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "разбаловать",
+      "word": "ра_баловать",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка РАЗ- пишется перед звонким согласным Б.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "разжалобить",
+      "word": "ра_жалобить",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка РАЗ- пишется перед звонким согласным Ж.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "раззеваться",
+      "word": "ра_зеваться",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка РАЗ- пишется перед звонким согласным З (удвоение ЗЗ на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "распорядок",
+      "word": "ра_порядок",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка РАС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "рассвет",
+      "word": "ра_свет",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка РАС- пишется перед глухим согласным С (удвоение СС на стыке морфем).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "рассчитать",
+      "word": "ра_считать",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка РАС- пишется перед глухим согласным С корня -счит- (удвоение СС).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "расчётливый",
+      "word": "ра_чётливый",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка РАС- пишется перед глухим согласным Ч корня -чёт- (пишется одна буква С).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "чрезмерный",
+      "word": "чре_мерный",
+      "missingLetter": "з",
+      "ruleExplanation": "Приставка ЧРЕЗ- пишется перед звонким согласным М.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "чересполосица",
+      "word": "чере_полосица",
+      "missingLetter": "с",
+      "ruleExplanation": "Приставка ЧЕРЕС- пишется перед глухим согласным П.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_Z_S",
+      "options": [
+        "з",
+        "с"
+      ],
+      "rate": 0.5
     }
+
+
   ]
 }
