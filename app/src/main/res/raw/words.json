@@ -16946,8 +16946,721 @@
         "с"
       ],
       "rate": 0.5
+    },
+    {
+      "correctForm": "предать (друга)",
+      "word": "пр_дать (друга)",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (передать врагу, изменить).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "придать (форму)",
+      "word": "пр_дать (форму)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении присоединения, добавления качества.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "предел (терпению)",
+      "word": "пр_дел (терпению)",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (граница, рубеж).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "придел (в храме)",
+      "word": "пр_дел (в храме)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении присоединения, пристройки.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "презирать (труса)",
+      "word": "пр_зирать (труса)",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении высшей степени («очень» не уважать, считать ничтожным).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "призирать (сироту)",
+      "word": "пр_зирать (сироту)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении приближения к себе (дать приют, заботиться).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преклонить (колени)",
+      "word": "пр_клонить (колени)",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении высшей степени (выразить глубокое уважение).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приклонить (ветку)",
+      "word": "пр_клонить (ветку)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении приближения, неполного действия (слегка нагнуть).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преходящий (успех)",
+      "word": "пр_ходящий (успех)",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (временный, проходящий мимо).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приходящий (вовремя)",
+      "word": "пр_ходящий (вовремя)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении приближения (являющийся куда-либо).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "непременное (условие)",
+      "word": "непр_менное (условие)",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (то, через что нельзя переступить; обязательное).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "неприменимый (на практике)",
+      "word": "непр_менимый (на практике)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении присоединения, приспособления к делу.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "превратить",
+      "word": "пр_вратить",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (переделать во что-то иное).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преклоняться",
+      "word": "пр_клоняться",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении высшей степени (относиться с глубоким уважением).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прекословить",
+      "word": "пр_кословить",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (говорить поперёк, возражать).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прельщать",
+      "word": "пр_льщать",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «очень» (сильно привлекать, очаровывать).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пренебрегать",
+      "word": "пр_небрегать",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении высшей степени («очень» не беречь, относиться свысока).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преобразить",
+      "word": "пр_образить",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (переделать облик, изменить вид).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преодолеть",
+      "word": "пр_одолеть",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (пересилить, справиться с трудностью).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преподавать",
+      "word": "пр_подавать",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (передавать знания).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пресечь",
+      "word": "пр_сечь",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (перерубить, резко остановить).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преследовать",
+      "word": "пр_следовать",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (идти по следу неотступно).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "претерпевать",
+      "word": "пр_терпевать",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (переживать изменения, выносить тяготы).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "беспрекословно",
+      "word": "беспр_кословно",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (без возражений, не говоря поперёк).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "камни преткновения",
+      "word": "камни пр_ткновения",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (то, обо что спотыкаются; помеха).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "непреложная (истина)",
+      "word": "непр_ложная (истина)",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (не подлежащая пересмотру, незыблемая).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преамбула",
+      "word": "пр_амбула",
+      "missingLetter": "е",
+      "ruleExplanation": "Словарное слово с иноязычным элементом ПРЕ- (вводная часть).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преграда",
+      "word": "пр_града",
+      "missingLetter": "е",
+      "ruleExplanation": "Приставка ПРЕ- в значении «пере-» (то, что перегораживает путь).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "преимущество",
+      "word": "пр_имущество",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «очень» (превосходство над другими).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "премьера",
+      "word": "пр_мьера",
+      "missingLetter": "е",
+      "ruleExplanation": "Словарное слово, пишется буква Е (первый показ).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "знаки препинания",
+      "word": "знаки пр_пинания",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «пере-» (остановка, перерыв в речи).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прерогатива",
+      "word": "пр_рогатива",
+      "missingLetter": "е",
+      "ruleExplanation": "Словарное слово с иноязычным элементом ПРЕ- (исключительное право).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пресловутый",
+      "word": "пр_словутый",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- в значении «очень» (широко известный, нашумевший).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пресмыкающиеся",
+      "word": "пр_смыкающиеся",
+      "missingLetter": "е",
+      "ruleExplanation": "Историческая приставка ПРЕ- (буква Е в составе корня/бывшей приставки, запомнить).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "претензия",
+      "word": "пр_тензия",
+      "missingLetter": "е",
+      "ruleExplanation": "Словарное слово, пишется буква Е.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приверженец",
+      "word": "пр_верженец",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении присоединения, близости к кому-либо.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "привилегия",
+      "word": "пр_вилегия",
+      "missingLetter": "и",
+      "ruleExplanation": "Словарное слово, пишется буква И (особое право).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "пригожий",
+      "word": "пр_гожий",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении приближения к идеалу (подходящий, красивый).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "придирчивый",
+      "word": "пр_дирчивый",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении приближения, присоединения (цепляющийся к мелочам).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "примитивный",
+      "word": "пр_митивный",
+      "missingLetter": "и",
+      "ruleExplanation": "Словарное слово, пишется буква И (простейший).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приоритет",
+      "word": "пр_оритет",
+      "missingLetter": "и",
+      "ruleExplanation": "Словарное слово, пишется буква И (первенство).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приспособить",
+      "word": "пр_способить",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении присоединения, доведения до нужного состояния.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "присягать",
+      "word": "пр_сягать",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении присоединения (приносить клятву).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "притязание",
+      "word": "пр_тязание",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении приближения к себе (стремление получить что-либо).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "причудливый",
+      "word": "пр_чудливый",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении неполноты действия (с причудами, затейливый).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "беспристрастный",
+      "word": "беспр_страстный",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении присоединения (не склоняющийся ни на чью сторону).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "беспричинный",
+      "word": "беспр_чинный",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- (без причины).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "неприступная (крепость)",
+      "word": "непр_ступная (крепость)",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- в значении приближения (крепость, к которой нельзя подступиться).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "привередливый",
+      "word": "пр_вередливый",
+      "missingLetter": "и",
+      "ruleExplanation": "Словарное слово с исторической приставкой ПРИ- (разборчивый, капризный).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "привидение",
+      "word": "пр_видение",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- (то, что привиделось, показалось).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "призвание",
+      "word": "пр_звание",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении приближения (склонность к какому-либо делу).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "приключение",
+      "word": "пр_ключение",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении присоединения (то, что приключилось).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "прискорбный",
+      "word": "пр_скорбный",
+      "missingLetter": "и",
+      "ruleExplanation": "Приставка ПРИ- (вызывающий скорбь, печальный).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "присутствовать",
+      "word": "пр_сутствовать",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- в значении близости, нахождения рядом.",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
+    },
+    {
+      "correctForm": "притворяться",
+      "word": "пр_творяться",
+      "missingLetter": "и",
+      "ruleExplanation": "Историческая приставка ПРИ- (принимать иной вид, делать вид).",
+      "wordPart": "PREFIX",
+      "ruleId": "PRE_PRE_PRI",
+      "options": [
+        "е",
+        "и"
+      ],
+      "rate": 0.5
     }
-
-
   ]
 }
