@@ -18347,7 +18347,7 @@
       "ruleId": "PRE_SIGN_HARD_SOFT",
       "options": [
         "-",
-        "ъ""
+        "ъ"
       ],
       "rate": 0.5
     },
@@ -18425,7 +18425,7 @@
       "ruleId": "PRE_SIGN_HARD_SOFT",
       "options": [
         "-",
-        "ъ""
+        "ъ"
       ],
       "rate": 0.5
     },
